@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gdzie Najtaniej? — Porównywarka cen gier</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="top-bar">
+        <div>
+          <h1>Gdzie <span>najtaniej?</span></h1>
+          <p class="sub">Porównaj ceny gier i walut w grach, śledź historię cen i ustawiaj alerty.</p>
+        </div>
+        <button id="watchToggle" class="watch-pill" type="button">♡ Obserwowane (<span id="watchCount">0</span>)</button>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-kind="games">🎮 Gry</button>
+        <button class="tab" data-kind="currency">💎 Waluty w grach</button>
+      </div>
+      <input id="q" type="search" autocomplete="off" autofocus>
+      <div id="history" class="history"></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="watchlistPanel" class="panel" style="margin-bottom:1.2rem" hidden></section>
+    <p id="status"></p>
+    <section id="hotDealsSection"></section>
+    <ul id="results" class="cards"></ul>
+    <section id="detail" hidden></section>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
