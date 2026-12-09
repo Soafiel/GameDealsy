@@ -1,4 +1,3 @@
-
 .env
 
 .venv/
@@ -14,7 +13,10 @@ __pycache__/
 *.db-shm
 raport_*.csv
 
-*.class
+static/app.js
+static/app.js.map
 
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
