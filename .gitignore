@@ -13,9 +13,6 @@ __pycache__/
 *.db-shm
 raport_*.csv
 
-static/app.js
-static/app.js.map
-
 .vscode/
 .idea/
 .DS_Store
